@@ -67,7 +67,7 @@ def label_to_emoji(label):
 def print_predictions(X, pred):
     print()
     for i in range(X.shape[0]):
-        print(X[i], label_to_emoji(int(pred[i])))
+        print(X[i], emo_utils.label_to_emoji(int(pred[i])))
         
         
 def plot_confusion_matrix(y_actu, y_pred, title='Confusion matrix', cmap=plt.cm.gray_r):
